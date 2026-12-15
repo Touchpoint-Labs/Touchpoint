@@ -13,7 +13,7 @@ This module is the **only** public entry point.  Everything else
 
 from __future__ import annotations
 
-__version__ = "0.3.0"
+__version__ = "0.3.1"
 
 from collections.abc import Callable
 from typing import Any
